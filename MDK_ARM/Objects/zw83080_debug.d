@@ -1,0 +1,9 @@
+.\objects\zw83080_debug.o: BSP\ZW83080\zw83080_debug.c
+.\objects\zw83080_debug.o: C:\Develop\Keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\zw83080_debug.o: C:\Develop\Keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\zw83080_debug.o: BSP\ZW83080\zw83080.h
+.\objects\zw83080_debug.o: C:\Develop\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\zw83080_debug.o: C:\Develop\Keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\zw83080_debug.o: BSP\ZW83080\zw83080_proto.h
+.\objects\zw83080_debug.o: BSP\ZW83080\zw83080_port.h
+.\objects\zw83080_debug.o: BSP\ZW83080\zw83080_debug.h
